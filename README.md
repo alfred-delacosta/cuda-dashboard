@@ -1,6 +1,6 @@
 # CUDA Dashboard
 
-LAN dashboard for NVIDIA GPU and CUDA status. It runs allowlisted `nvidia-smi` and `nvcc` commands on the machine that hosts the app, then shows a mobile-friendly UI. Raw output is one click away.
+LAN dashboard for NVIDIA GPU and CUDA status. It runs allowlisted `nvidia-smi` and `nvcc` commands on the machine that hosts the app, then shows a mobile-friendly UI. Raw output is one click away. The browser tab and home screen use the CUDA Dashboard icon.
 
 Copyright Advanced Software and AI Solutions LLC
 
